@@ -2,7 +2,7 @@ import Link from "next/link";
 import { FaInstagram, FaFacebookF, FaLinkedinIn } from "react-icons/fa";
 
 const footerLinks = [
-  { name: "Acerca de", href: "#nosotros" },
+  { name: "Acerca de", href: "/about" },
   { name: "Política de privacidad", href: "#" },
   { name: "Aviso legal", href: "#" },
   { name: "Política de cookies", href: "#" },
