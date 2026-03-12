@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { FaArrowRight } from "react-icons/fa6";
 import { IoDiamond, IoSparkles, IoShirt } from "react-icons/io5";
@@ -60,13 +61,13 @@ function CollectionCard({ collection, index }: { collection: CollectionData; ind
           </p>
         </div>
         <div className="mt-8">
-          <a
-            href="#"
+          <Link
+            href="/collections"
             className="inline-flex items-center gap-2 text-secondary hover:text-secondary-light transition-colors duration-300 text-sm font-medium group/link"
           >
             Explorar
             <FaArrowRight className="group-hover/link:translate-x-1 transition-transform duration-300" size={12} />
-          </a>
+          </Link>
         </div>
       </div>
     </div>

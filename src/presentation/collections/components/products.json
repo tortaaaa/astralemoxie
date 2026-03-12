@@ -1,0 +1,251 @@
+[
+  {
+    "id": "vestido-tartan-red",
+    "title": "Vestido Tartan Red",
+    "category": "Vestidos",
+    "price": 89990,
+    "originalPrice": 99990,
+    "description": "Vestido de diseno exclusivo con estructura elegante, corte ajustado y una presencia que mezcla romance, fuerza y movimiento.",
+    "colors": [
+      { "name": "Rojo Tartan", "hex": "#d04f4f" },
+      { "name": "Azul Noche", "hex": "#264b7a" },
+      { "name": "Bosque", "hex": "#35624a" }
+    ],
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "stock": 12,
+    "details": [
+      "Diseno con caida fluida y silueta definida para ocasiones especiales.",
+      "Tela suave con cuerpo medio, ideal para eventos de dia y noche.",
+      "Cierre lateral invisible y forreria liviana para mayor comodidad."
+    ],
+    "care": [
+      "Lavar a mano con agua fria o usar ciclo delicado.",
+      "No usar secadora ni cloro.",
+      "Planchar a baja temperatura por el reves."
+    ],
+    "gallery": [
+      {
+        "label": "Principal",
+        "gradient": "linear-gradient(180deg, #24d1c2 0%, #0e615f 45%, #071c24 100%)",
+        "accent": "#ff3c5f",
+        "mood": "editorial"
+      },
+      {
+        "label": "Ficha",
+        "gradient": "linear-gradient(180deg, #f2f0eb 0%, #d8d4ca 100%)",
+        "accent": "#d04f4f",
+        "mood": "lookbook"
+      },
+      {
+        "label": "Detalle",
+        "gradient": "linear-gradient(180deg, #d64952 0%, #7b1f35 100%)",
+        "accent": "#f6d776",
+        "mood": "closeup"
+      },
+      {
+        "label": "Set",
+        "gradient": "linear-gradient(180deg, #25d3c6 0%, #0f3440 100%)",
+        "accent": "#f6b03d",
+        "mood": "campaign"
+      }
+    ]
+  },
+  {
+    "id": "vestido-blue-waves",
+    "title": "Vestido Blue Waves",
+    "category": "Vestidos",
+    "price": 129990,
+    "originalPrice": null,
+    "description": "Una pieza vaporosa y expansiva inspirada en el movimiento del agua. Ideal para celebraciones, sesiones o dias donde quieres sentirte protagonista.",
+    "colors": [
+      { "name": "Azul Ceremonia", "hex": "#2856a8" },
+      { "name": "Marfil", "hex": "#f6efdf" }
+    ],
+    "sizes": ["S", "M", "L"],
+    "stock": 8,
+    "details": [
+      "Falda amplia con caida ligera y presencia escenica.",
+      "Busto estructurado con terminaciones delicadas.",
+      "Disenado para fotografias, eventos y rituales especiales."
+    ],
+    "care": [
+      "Limpieza en seco recomendada.",
+      "Guardar colgado y protegido de la luz directa.",
+      "No planchar directamente sobre aplicaciones."
+    ],
+    "gallery": [
+      {
+        "label": "Principal",
+        "gradient": "linear-gradient(180deg, #9dd0ff 0%, #5e8dd7 55%, #24345d 100%)",
+        "accent": "#ffffff",
+        "mood": "flow"
+      },
+      {
+        "label": "Outdoor",
+        "gradient": "linear-gradient(180deg, #7ac7ff 0%, #3f67cf 100%)",
+        "accent": "#f7f2dd",
+        "mood": "garden"
+      },
+      {
+        "label": "Detalle",
+        "gradient": "linear-gradient(180deg, #d6ecff 0%, #87b7ff 100%)",
+        "accent": "#ffcb6b",
+        "mood": "fabric"
+      }
+    ]
+  },
+  {
+    "id": "blusa-cosmic-gold",
+    "title": "Blusa Cosmic Gold",
+    "category": "Blusas",
+    "price": 59990,
+    "originalPrice": 69990,
+    "description": "Blusa de aire retro con bordados dorados y mangas livianas. Una prenda para elevar cualquier look con un brillo sutil y sofisticado.",
+    "colors": [
+      { "name": "Blanco Nube", "hex": "#f6f2e8" },
+      { "name": "Dorado Solar", "hex": "#d4a843" }
+    ],
+    "sizes": ["XS", "S", "M", "L"],
+    "stock": 10,
+    "details": [
+      "Textura fresca y ligera con detalles bordados.",
+      "Manga amplia con caida natural.",
+      "Combina perfecto con denim, sastreria o faldas fluidas."
+    ],
+    "care": [
+      "Lavar a mano separadamente.",
+      "No retorcer.",
+      "Secar en plano a la sombra."
+    ],
+    "gallery": [
+      {
+        "label": "Principal",
+        "gradient": "linear-gradient(180deg, #f7f0e2 0%, #d7cba9 55%, #7f6d3f 100%)",
+        "accent": "#d4a843",
+        "mood": "gold"
+      },
+      {
+        "label": "Detalle",
+        "gradient": "linear-gradient(180deg, #fefcf5 0%, #e8dab2 100%)",
+        "accent": "#c48b2e",
+        "mood": "embroidery"
+      }
+    ]
+  },
+  {
+    "id": "falda-midnight-star",
+    "title": "Falda Midnight Star",
+    "category": "Faldas",
+    "price": 74990,
+    "originalPrice": null,
+    "description": "Falda de silueta limpia con un dramatismo silencioso. Disenada para jugar con capas, botas y prendas con mucha personalidad.",
+    "colors": [
+      { "name": "Negro Cosmos", "hex": "#0d1124" },
+      { "name": "Azul Profundo", "hex": "#15244a" }
+    ],
+    "sizes": ["S", "M", "L", "XL"],
+    "stock": 5,
+    "details": [
+      "Corte largo con movimiento elegante.",
+      "Pretina firme para mejor estructura.",
+      "Ideal para estilismos nocturnos y de temporada."
+    ],
+    "care": [
+      "Lavar en seco o ciclo delicado.",
+      "No mezclar con prendas claras.",
+      "Planchar con vapor suave."
+    ],
+    "gallery": [
+      {
+        "label": "Principal",
+        "gradient": "linear-gradient(180deg, #0b1430 0%, #111f4a 50%, #04060d 100%)",
+        "accent": "#d4a843",
+        "mood": "night"
+      },
+      {
+        "label": "Editorial",
+        "gradient": "linear-gradient(180deg, #18295b 0%, #080b15 100%)",
+        "accent": "#7d8cff",
+        "mood": "silhouette"
+      }
+    ]
+  },
+  {
+    "id": "vestido-aurora",
+    "title": "Vestido Aurora",
+    "category": "Vestidos",
+    "price": 149990,
+    "originalPrice": null,
+    "description": "Una pieza eterea con estampado floral y movimiento amplio. Perfecta para escapadas, celebraciones solares y momentos de expansion.",
+    "colors": [
+      { "name": "Marfil Floral", "hex": "#f3e6d7" },
+      { "name": "Coral", "hex": "#ef916f" },
+      { "name": "Cielo", "hex": "#9fc1df" }
+    ],
+    "sizes": ["S", "M", "L"],
+    "stock": 7,
+    "details": [
+      "Estampado floral suave y luminoso.",
+      "Tela aireada con excelente movimiento.",
+      "Pensado para looks bohemios y sofisticados."
+    ],
+    "care": [
+      "Lavar a mano.",
+      "No usar secadora.",
+      "Guardar en funda de tela."
+    ],
+    "gallery": [
+      {
+        "label": "Principal",
+        "gradient": "linear-gradient(180deg, #b9d5f3 0%, #e8d8c7 55%, #dba165 100%)",
+        "accent": "#ef916f",
+        "mood": "coast"
+      },
+      {
+        "label": "Detalle",
+        "gradient": "linear-gradient(180deg, #fff6ee 0%, #f4d6c3 100%)",
+        "accent": "#7fb38f",
+        "mood": "print"
+      }
+    ]
+  },
+  {
+    "id": "conjunto-stellar",
+    "title": "Conjunto Stellar",
+    "category": "Conjuntos",
+    "price": 189990,
+    "originalPrice": 239990,
+    "description": "Conjunto statement para mujeres que quieren una presencia fuerte, moderna y magnetica. Atemporal, comodo y lleno de caracter.",
+    "colors": [
+      { "name": "Verde Neon", "hex": "#24d1c2" },
+      { "name": "Negro Eclipse", "hex": "#051017" },
+      { "name": "Rojo Orbit", "hex": "#ff3c5f" }
+    ],
+    "sizes": ["XS", "S", "M", "L"],
+    "stock": 9,
+    "details": [
+      "Conjunto de dos piezas con silueta editorial.",
+      "Contraste vibrante entre color, estructura y fluidez.",
+      "Ideal para estilismos nocturnos y campañas visuales."
+    ],
+    "care": [
+      "Lavar a mano por separado.",
+      "No exponer a calor alto.",
+      "Guardar colgado para preservar la forma."
+    ],
+    "gallery": [
+      {
+        "label": "Principal",
+        "gradient": "linear-gradient(180deg, #24d1c2 0%, #0e615f 45%, #071c24 100%)",
+        "accent": "#ff3c5f",
+        "mood": "stellar"
+      },
+      {
+        "label": "Close Up",
+        "gradient": "linear-gradient(180deg, #102b37 0%, #061117 100%)",
+        "accent": "#24d1c2",
+        "mood": "texture"
+      }
+    ]
+  }
+]
