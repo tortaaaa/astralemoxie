@@ -23,10 +23,6 @@ export default function AboutCta() {
           <span>+</span>
         </div>
 
-        <p className="mt-8 font-serif text-4xl italic leading-snug text-accent-cream">
-          Puedes ser un Astrale Moxie!
-        </p>
-        <div className="mx-auto mt-8 h-px w-28 bg-secondary/70" />
 
         <Link
           href="/collections"

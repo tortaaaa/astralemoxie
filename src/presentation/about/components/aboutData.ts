@@ -30,20 +30,20 @@ export const values = [
 
 export const universeMoments = [
   {
-    image: "/about/about-universe-1.png",
+    image: "/about/about-universe-1.jpeg",
     imagePosition: "object-left",
     title: "Moda, no es un mood. Es tu expresion maxima de quien eres...",
     align: "left",
   },
   {
-    image: "/about/about-universe-2.png",
+    image: "/about/about-universe-2.jpeg",
     imagePosition: "object-[85%_20%]",
     title:
       "Puedes descubrir mas de tu carta astral y portar joyeria como amuleto de poder...",
     align: "right",
   },
   {
-    image: "/about/about-universe-3.png",
+    image: "/about/about-universe-3.jpeg",
     imagePosition: "object-left",
     title: "Puedes ser un Astrale Moxie!",
     align: "left",

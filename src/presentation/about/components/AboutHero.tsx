@@ -85,7 +85,7 @@ export default function AboutHero() {
             El cosmos en cada <span className="text-secondary">detalle</span>
           </h1>
           <p className="mx-auto mt-8 max-w-4xl text-lg leading-9 text-white/60 sm:text-2xl sm:leading-[3rem]">
-            En Astromoxie, creemos que la moda y la astrologia comparten un
+            En Astrale Moxie, creemos que la moda y la astrologia comparten un
             lenguaje universal: ambas son formas de expresar quien eres y quien
             deseas ser.
           </p>
